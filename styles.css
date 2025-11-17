@@ -1,0 +1,492 @@
+/* ===========================
+   CSS Reset & Base Styles
+   =========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===========================
+   Color System
+   =========================== */
+:root {
+    /* Primary Colors */
+    --primary-500: #0057B7;
+    --primary-700: #00418A;
+    --primary-100: #E6F0F9;
+
+    /* Neutral Colors */
+    --neutral-900: #111827;
+    --neutral-600: #4B5563;
+    --neutral-200: #E5E7EB;
+    --neutral-100: #F3F4F6;
+    --neutral-50: #F9FAFB;
+
+    /* Spacing */
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 32px;
+    --space-xl: 48px;
+    --space-xxl: 64px;
+
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+}
+
+/* ===========================
+   Typography
+   =========================== */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--neutral-900);
+    background-color: var(--neutral-50);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+    margin: 0;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 24px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: var(--neutral-600);
+}
+
+h3 {
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    color: var(--neutral-900);
+}
+
+h4 {
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+p {
+    margin: 0;
+}
+
+/* ===========================
+   Layout
+   =========================== */
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 var(--space-md);
+}
+
+.section {
+    padding: var(--space-xxl) 0;
+}
+
+/* ===========================
+   Hero Section
+   =========================== */
+.hero-section {
+    background-color: var(--neutral-100);
+    padding: var(--space-xxl) 0;
+    text-align: center;
+    border-bottom: 1px solid var(--neutral-200);
+}
+
+.name {
+    margin-bottom: var(--space-sm);
+}
+
+.title {
+    margin-bottom: var(--space-lg);
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+    margin-bottom: var(--space-lg);
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: 14px;
+    color: var(--neutral-600);
+}
+
+.contact-item a {
+    color: var(--primary-500);
+    text-decoration: none;
+    transition: color 200ms ease-out;
+}
+
+.contact-item a:hover {
+    color: var(--primary-700);
+    text-decoration: underline;
+}
+
+.icon {
+    width: 16px;
+    height: 16px;
+    stroke-width: 2;
+}
+
+/* Download Button */
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: 12px 24px;
+    background-color: var(--primary-500);
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 250ms ease-out;
+}
+
+.download-btn:hover {
+    background-color: var(--primary-700);
+    transform: translateY(-2px);
+}
+
+.download-btn:active {
+    transform: scale(0.98);
+}
+
+.download-btn .icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* ===========================
+   Professional Summary
+   =========================== */
+.summary-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--neutral-900);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ===========================
+   Key Achievements
+   =========================== */
+.achievements-section {
+    background-color: var(--neutral-100);
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-md);
+    margin-top: var(--space-lg);
+}
+
+.achievement-card {
+    background-color: #FFFFFF;
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--neutral-200);
+    transition: all 200ms ease-out;
+}
+
+.achievement-card:hover {
+    border-color: var(--primary-500);
+    transform: translateY(-2px);
+}
+
+.achievement-icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-100);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-sm);
+}
+
+.achievement-icon svg {
+    width: 24px;
+    height: 24px;
+    color: var(--primary-500);
+}
+
+.achievement-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--neutral-600);
+}
+
+/* ===========================
+   Skills Section
+   =========================== */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: var(--space-lg);
+}
+
+.skill-pill {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-sm);
+    background-color: var(--neutral-200);
+    color: var(--neutral-900);
+    font-size: 16px;
+    border-radius: var(--radius-sm);
+    transition: all 200ms ease-out;
+}
+
+.skill-pill:hover {
+    background-color: var(--primary-100);
+    color: var(--primary-700);
+    transform: translateY(-1px);
+}
+
+/* ===========================
+   Timeline (Experience & Education)
+   =========================== */
+.timeline {
+    position: relative;
+    margin-top: var(--space-lg);
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: var(--space-md);
+    margin-bottom: var(--space-xl);
+    position: relative;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-date {
+    text-align: right;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--neutral-600);
+    padding-top: 2px;
+}
+
+.timeline-content {
+    padding-left: var(--space-md);
+    border-left: 1px solid var(--neutral-200);
+}
+
+.job-title {
+    margin-bottom: var(--space-xs);
+    color: var(--neutral-900);
+}
+
+.company-info {
+    font-size: 14px;
+    color: var(--neutral-600);
+    margin-bottom: var(--space-sm);
+}
+
+.responsibilities {
+    list-style: disc;
+    padding-left: 20px;
+    color: var(--neutral-600);
+}
+
+.responsibilities li {
+    margin-bottom: var(--space-xs);
+    line-height: 1.6;
+}
+
+/* ===========================
+   Additional Skills
+   =========================== */
+.additional-skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-lg);
+    margin-top: var(--space-lg);
+}
+
+.skill-category {
+    background-color: var(--neutral-100);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--neutral-200);
+}
+
+.category-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+    color: var(--primary-500);
+}
+
+.skill-category ul {
+    list-style: none;
+}
+
+.skill-category li {
+    padding: var(--space-xs) 0;
+    color: var(--neutral-600);
+}
+
+/* ===========================
+   Footer
+   =========================== */
+.footer {
+    background-color: var(--neutral-100);
+    padding: var(--space-lg) 0;
+    text-align: center;
+    border-top: 1px solid var(--neutral-200);
+}
+
+.footer p {
+    font-size: 14px;
+    color: var(--neutral-600);
+    margin-bottom: var(--space-xs);
+}
+
+.copyright {
+    font-size: 14px;
+    color: var(--neutral-600);
+}
+
+/* ===========================
+   Animations
+   =========================== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 400ms ease-out forwards;
+    opacity: 0;
+}
+
+.fade-in:nth-child(1) {
+    animation-delay: 100ms;
+}
+
+.fade-in:nth-child(2) {
+    animation-delay: 200ms;
+}
+
+.fade-in:nth-child(3) {
+    animation-delay: 300ms;
+}
+
+.fade-in:nth-child(4) {
+    animation-delay: 400ms;
+}
+
+/* ===========================
+   Responsive Design
+   =========================== */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .container {
+        padding: 0 var(--space-sm);
+    }
+
+    .section {
+        padding: var(--space-xl) 0;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: var(--space-sm);
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+    }
+
+    .timeline-date {
+        text-align: left;
+        padding-top: 0;
+    }
+
+    .timeline-content {
+        padding-left: var(--space-sm);
+    }
+
+    .achievements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .additional-skills {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===========================
+   Print Styles
+   =========================== */
+@media print {
+    body {
+        background-color: #FFFFFF;
+    }
+
+    .download-btn {
+        display: none;
+    }
+
+    .section {
+        padding: var(--space-lg) 0;
+        page-break-inside: avoid;
+    }
+
+    .timeline-item {
+        page-break-inside: avoid;
+    }
+
+    .achievement-card {
+        page-break-inside: avoid;
+    }
+
+    a {
+        color: var(--neutral-900);
+        text-decoration: none;
+    }
+}
